@@ -298,7 +298,7 @@ window.PERSONAGEM = {
       [
         [
           "Desviar Ataques",
-          "Quando uma jogada de ataque atinge você e seu dano inclui dano de concussão, perfurante ou cortante, você pode <b>realizar uma Reação</b> para reduzir o dano total do ataque contra você. A <b>redução é igual a 1d10 mais seu modificador de Destreza</b> e nível de Monge. <br>Se você reduzir o dano a 0, poderá gastar <b>1 Ponto de Foco para redirecionar parte da força do ataque.</b> Se você fizer isso, escolha uma criatura que você possa ver a até 1,5 metro de você mesmo se o ataque for corpo a corpo ou uma criatura que você possa ver a até 18 metros de você que não esteja atrás de Cobertura Total se o ataque for à distância. Essa criatura deve ser bem sucedida em um teste de resistência de Destreza ou sofrerá dano igual a duas jogadas de seu dado de Artes Marciais mais seu modificador de Destreza. O dano é do mesmo tipo causado pelo ataque."
+          "Quando uma jogada de ataque atinge você e seu dano inclui dano de concussão, perfurante ou cortante, você pode <b>realizar uma Reação</b> para reduzir o dano total do ataque contra você. A <b>redução</b> é igual a <b>1d10</b> + <b>4</b> Mod Des  + <b>9</b> Níveis de Monge. <br>Se você <b>reduzir o dano a 0</b>, poderá gastar <b>1 Ki</b> para <b>redirecionar</b> parte da força do <b>ataque.</b> Se você fizer isso, <b>escolha uma criatura</b> que você possa ver a até <b>1,5 metro</b> de você mesmo se o ataque for corpo a corpo ou uma criatura que você possa ver a até 18 metros de você que <b>não esteja atrás de Cobertura Total</b> se o ataque for à distância. Essa criatura deve ser bem sucedida em um <b>teste de resistência de Destreza</b> ou sofrerá dano igual a <b>2</b> jogadas de seu dado de Artes Marciais <b>(d8)</b> mais seu modificador de Destreza <b>(4)</b>. O dano é do mesmo tipo causado pelo ataque."
         ]
       ]
     ],
@@ -306,12 +306,8 @@ window.PERSONAGEM = {
       "Monge · Nível 3 · Caminho do Vazio",
       [
         [
-          "Toque Entrópico",
-          "Quando você adota esta Tradição no 3º nível, você aprende a recorrer ao poder do vazio para destruir. Como uma ação, você pode tocar um objeto minúsculo e não mágico que não esteja sendo usado ou carregado e desviá-lo para um espaço extradimensional. O objeto permanece neste espaço extradimensional enquanto você conseguir manter sua concentração nele, como se estivesse se concentrando em um feitiço. Se você mantiver a concentração por 1 hora, o objeto será destruído permanentemente. Se você perder sua concentração, o objeto reaparecerá em um espaço desocupado, o mais próximo possível de sua localização anterior. Depois de usar esse recurso para destruir e objetar permanentemente, você não poderá usá-lo novamente até terminar um descanso longo, a menos que gaste 3 pontos de ki para usar esse recurso novamente. O tamanho dos objetos não mágicos que você pode destruir com esse recurso aumenta à medida que você ganha níveis nesta classe: no 6º nível (Médio), no 11º nível (Grande) e no 17º nível (Enorme)."
-        ],
-        [
           "Portadora do Vazio",
-          "A partir do 3º nível, sua conexão com o vazio permite que você canalize seu poder através de seus ataques. Uma vez por turno, quando você atinge uma criatura com um ataque desarmado ou ataque com arma de monge, você pode gastar 1 ponto de ki para causar 1d12 de dano de força adicional ao alvo. Se você usar esse recurso para causar dano de força a uma criatura que esteja se concentrando em uma magia, ela terá desvantagem em seu teste de resistência de Constituição para manter sua concentração."
+          "A partir do 3º nível, sua conexão com o vazio permite que você canalize seu poder através de seus ataques. <b>Uma vez por turno,</b> quando você atinge uma criatura com um ataque desarmado ou ataque com arma de monge, você pode gastar <b>1 Ki</b> para <b>causar 1d12 de dano de força adicional</b> ao alvo. Se você usar esse recurso para causar dano de força a uma criatura que esteja se concentrando em uma magia, ela <b>terá desvantagem em seu teste de resistência de Constituição</b> para manter sua concentração."
         ]
       ]
     ],
@@ -320,7 +316,7 @@ window.PERSONAGEM = {
       [
         [
           "Queda Lenta",
-          "Você pode realizar uma Reação ao cair para reduzir qualquer dano causado pela queda em uma quantidade igual a cinco vezes o seu nível de Monge. (Reduz 45 de dano de queda)"
+          "Você pode realizar uma <b>Reação</b> ao cair <b>para reduzir qualquer dano causado</b> pela queda em uma quantidade igual a cinco vezes o seu nível de Monge. <b>(Reduz 45 de dano de queda)</b>"
         ]
       ]
     ],
@@ -329,11 +325,11 @@ window.PERSONAGEM = {
       [
         [
           "Ataque Extra",
-          "Sua prática de artes marciais lhe dá domínio de estilos de combate que usam suas armas ou <b>Ataque Desarmado</b>, que são as seguintes:<br><br>• <b>Ataque Desarmado Bônus.</b> Você pode realizar um Ataque Desarmado como uma Ação Bônus.<br>• <b>Dado de Artes Marciais.</b> Você pode rolar <b>1d8 no lugar do dano normal</b> de suas armas ou do Ataque Desarmado. (Este dado muda conforme você ganha níveis de Monge).<br>• <b>Ataques Destros.</b> Você usa seu <b>modificador de Destreza</b> em vez de seu modificador de Força para as <b>jogadas de ataque e dano</b>. Além disso, quando você usa a opção <b>Agarrar</b> ou <b>Empurrar</b> você pode usar seu modificador de Destreza para determinar a CD de salvamento."
+          "Você pode atacar <b>duas vezes</b> em vez de uma sempre que realizar a ação Atacar no seu turno."
         ],
         [
           "Golpe Atordoante",
-          "Uma vez por turno, quando você acertar uma criatura com uma arma de Monge ou um Ataque Desarmado, você pode gastar 1 Ponto de Foco para tentar um ataque atordoante. O alvo deve fazer um teste de resistência de Constituição. Se falhar, o alvo fica com a condição Atordoado até o início do seu próximo turno. Em um teste bem-sucedido, a Velocidade do alvo é reduzida à metade até o início do seu próximo turno, e a próxima jogada de ataque feita contra o alvo antes disso terá Vantagem."
+          "Uma vez por turno, quando você acertar uma criatura com uma arma de Monge ou um Ataque Desarmado, você pode <b>gastar 1 Ki</b> para tentar um <b>ataque atordoante</b>. O alvo deve fazer um <b>teste de resistência de Constituição.</b> Se falhar, o alvo fica com a condição <b>Atordoado até o início do seu próximo turno.</b> Em um teste bem-sucedido, <b>a Velocidade do alvo é reduzida à metade</b> até o início do seu próximo turno, e a <b>próxima jogada</b> de ataque feita contra o alvo antes disso <b>terá Vantagem.</b>"
         ]
       ]
     ],
@@ -342,7 +338,7 @@ window.PERSONAGEM = {
       [
         [
           "Ataques Fortalecidos",
-          "Sempre que você causa dano com seu Ataque Desarmado, ele pode causar dano de Força à sua escolha ou seu tipo de dano normal."
+          "Sempre que você causa dano com seu Ataque Desarmado, ele <b>pode causar dano de Força à sua escolha</b> ou seu tipo de dano normal."
         ]
       ]
     ],
@@ -351,11 +347,11 @@ window.PERSONAGEM = {
       [
         [
           "Passo Vorpal",
-          "A partir do 6º nível, quando você usa Passo do Vento, você utiliza o poder do vazio para se desincorporar. Até o final do seu turno atual, você pode se mover através de objetos e criaturas não-mágicas como se fossem terrenos difíceis. Se você terminar esse movimento dentro de um objeto ou criatura, você será instantaneamente desviado para o espaço desocupado mais próximo, sofrendo 1d10 de dano de força para cada 1,5 metro que você for forçado a se mover."
+          "A partir do 6º nível, quando você usa <b>Passo do Vento</b>, você utiliza o poder do vazio para se <b>desincorporar.</b> Até o final do seu turno atual, você pode <b>se mover através de objetos e criaturas não-mágicas</b> como se fossem terrenos difíceis. Se você <b>terminar esse movimento dentro de um objeto ou criatura,</b> você será instantaneamente desviado para o espaço desocupado mais próximo, sofrendo <b>1d10 de dano de força para cada 1,5 metro que você for forçado a se mover.</b>"
         ],
         [
           "Alma Vazia",
-          "No 6º nível, você aprende a lutar sem ser oprimido por sua própria energia vital. Quando você não tiver mais ki, sua velocidade de movimento aumenta em 3 metros e você ganha pontos de vida temporários iguais ao seu modificador de Sabedoria (mínimo de 1) no início de cada um de seus turnos."
+          "No 6º nível, você aprende a lutar sem ser oprimido por sua própria energia vital. Quando você <b>não tiver mais ki</b>, sua velocidade de <b>movimento aumenta em 3 metros</b> e você ganha <b>pontos de vida temporários</b> iguais ao seu modificador de Sabedoria <b>(2)</b> no início de cada um de seus turnos."
         ]
       ]
     ],
@@ -364,7 +360,7 @@ window.PERSONAGEM = {
       [
         [
           "Evasão",
-          "Quando você está sujeito a um efeito que permite que você faça um teste de resistência de Destreza para sofrer apenas metade do dano, você não sofre nenhum dano se tiver sucesso no teste de resistência e apenas metade do dano se falhar. Você não se beneficia deste recurso se tiver a condição Incapacitado ."
+          "Quando você está sujeito a um efeito que permite que você <b>faça um teste de resistência de Destreza</b> para sofrer apenas <b>metade do dano,</b> você não sofre nenhum dano <b>se tiver sucesso no teste de resistência</b> e apenas metade do dano se falhar. Você não se beneficia deste recurso se tiver a condição Incapacitado ."
         ]
       ]
     ],
@@ -373,7 +369,7 @@ window.PERSONAGEM = {
       [
         [
           "Movimento Acrobático",
-          "Enquanto não estiver usando armadura ou empunhando um escudo, você ganha a habilidade de se mover ao longo de superfícies verticais e através de líquidos no seu turno sem cair durante o movimento."
+          "Enquanto não estiver usando armadura ou empunhando um escudo, você ganha a <b>habilidade de se mover ao longo de superfícies verticais e através de líquidos no seu turno sem cair durante o movimento.</b>"
         ]
       ]
     ]
@@ -394,7 +390,7 @@ window.PERSONAGEM = {
     {
       "id": "mgf",
       "nome": "Passo Místico",
-      "max": 2,
+      "max": 1,
       "curto": true
     }
   ],
@@ -461,7 +457,7 @@ window.PERSONAGEM = {
         "circulo": 3,
         "dominio": false,
         "meta": "Reação: Manobra Resposta + Golpe Básico",
-        "texto": "Se um inimigo errar um golpe corpo a corpo em você, use sua Reação e seu Dado de Superioridade (d6) para dar 1 ataque desarmado grátis (1d8 + 1d6 + 4)."
+        "texto": "Se um <b>inimigo errar um golpe corpo a corpo em você</b>, use sua <b>Reação</b> e seu Dado de Superioridade (d6) para dar 1 ataque desarmado grátis <b>(1d8 + 1d6 + 5).</b><br><br>Combo: Você também pode gastar <b>1 Ki</b> para Adicionar <b>+1d12 de dano de força impondo desvantagem</b> contra o inimigo."
       },
       {
         "nome": "Desviar Ataques",
@@ -469,6 +465,13 @@ window.PERSONAGEM = {
         "dominio": false,
         "meta": "1/dia por Descanso Longo",
         "texto": "Se sofrer dano contundente, perfurante ou cortante (corpo a corpo ou à distância), use sua Reação para reduzir o dano em 1d10 + 13. Se zerar o dano, gaste 1 Foco para devolver o golpe (teste de Destreza CD 15/14 ou sofre 2d8 + 4 de dano)."
+      },
+      {
+        "nome": "Transportar-se",
+        "circulo": 4,
+        "dominio": false,
+        "meta": "Ação Bônus: 1/dia por Descanso Longo",
+        "texto": "Por meio de uma palavra ou um som, você se teletransporta ao local desejado dentro de uma área de 9m."
       },
     ],
     "resumo": "Na tabela abaixo, usaremos para marcador dos seus Pontos de Ki para cada habilidade que necessitar desse consumo",
@@ -482,7 +485,8 @@ window.PERSONAGEM = {
     "filtros": {
       "1": "Encantamento",
       "2": "custo: 2 Ki",
-      "3": "Buffar"
+      "3": "Buffar",
+      "4": "Magia"
     },
     "niveis": [
       9
@@ -490,7 +494,7 @@ window.PERSONAGEM = {
     "espacos": [
       9
     ],
-    "regra": "Cada magia de 1º a 5º ciclo gasta um espaço do mesmo ciclo (ou de um maior, para ficar mais forte). Os espaços voltam no Descanso Longo. Componentes: <b>V</b> verbal, <b>S</b> somático, <b>M</b> material."
+    "regra": "Os seus Pontos de Foco é a energia latente concentrada dentro de você. Para cada habilidade que você gasta 1 Ponto ou <b>1 Ki</b> você transforma essa energia em poder bruto, causando efeitos inimaginaveis contra seus inimigos mas te trazendo mais cansaço. Quando seus pontos de Ki zeram, você não perde PV não entra em Exaustão, mas fica sem a energia de outro plano para te suprir em combate."
   },
  "equipamentos": [
     [
@@ -499,67 +503,44 @@ window.PERSONAGEM = {
         [
           "Armadura e escudo",
           [
-            "Cota de Malha — C.A 16 (desvantagem em Furtividade, −2)",
-            "Escudo — +2 de C.A (total C.A 18)"
+            "<b>Braçadeiras de Defesa</b> <br> Descrição visual: Braçadeiras leves e ajustadas aos punhos, reforçadas com runas de proteção que não atrapalham a flexibilidade dos movimentos nem cobrem as tatuagens das mãos.<br>Passiva: Concede +2 na Classe de Armadura (CA) enquanto você não estiver vestindo armadura nem usando escudo (elevando sua CA para 18).<br>",
+            "<b>Vestes de Viajante / Traje Monástico</b><br> Leve, confortável para acrobacias e com espaço para as braçadeiras e tatuagens visíveis.",
           ]
         ],
         [
           "Armas",
           [
-            "Poste de Luz — 1d6 (versátil 1d8), Maestria: Drenar",
-            "Adaga de reserva — 1d4"
+            "<b>Tatuagem da Garra Mística</b> <br> Descrição visual: Padrões geométricos arcanos gravados nos antebraços e nas costas das mãos da Sarai, que pulsam com energia violeta do vazio quando canalizados.<br><br> Passiva: +1 Nas jogadas de Ataque e Dano comseus ataques desarmados e garras. <br><br>Habilidade: <b>Golpe Místico</b> (1/Descanso Longo — Ação Bônus): Por 1 minuto, suas garras se estendem com energia sombria. Seus ataques corpo a corpo passam a ter alcance de 4,5 metros (15 pés) e causam +1d6 de dano de força extra em cada acerto.",
           ]
         ],
         [
-          "Itens mágicos",
+          "Carregando",
           [
-            "Cordas Élficas (Foco de Conjuração) — +1 ataque e +1 dano",
-            "2 Poções de Cura Maior",
-            "Bolsa Espaçosa — guarda até 250 kg sem peso extra"
+            "Mochila - Pacote de Explorador + Utilitários",
+            "Mapa Simples de Onur (como era antes)",
           ]
         ]
       ]
     ],
     [
-      "Recompensas da Campanha",
+      "Inventário e Itens Utilitários",
       [
-        [
-          "Ferramentas",
-          [
-            "Cantil de 2 L de água",
-            "Símbolo Sagrado de prata",
-            "Kit de curandeiro (10 usos)"
-          ]
-        ],
         [
           "Mochila de couro",
           [
-            "Livro de Orações",
-            "6 pergaminhos de conjuração",
-            "8 velas",
-            "Giz",
-            "Frasco com 300 ml de óleo",
+            "Poções de Cura - 3 unidades (Ação Bônus para beber, recupera 30 Pontos de vida cada unidade)",
+            "Saco de dormir",
+            "Pederneira de pedras",
+            "1 Pedra da Lua",
             "Palha para fogo",
-            "Corda de seda (15 m)",
-            "Rações para 7 dias"
+            "Corda de seda (15 m)"
           ]
         ],
-        [
-          "Materiais para conjuração",
-          [
-            "Areia",
-            "Penas",
-            "Mato seco",
-            "Incenso",
-            "Pederneira de pedras",
-            "Diamante de 300 po (Revivificar)",
-            "Pó de prata"
-          ]
-        ]
+        
       ]
     ]
   ],
-  "dinheiro": 10,
+  "dinheiro": 15,
   "cidade": "Onur",
   "combate": {
     "ca": 18, 
