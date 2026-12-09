@@ -6,7 +6,7 @@ window.PERSONAGEM = {
   "titulo": "Sarai",
   "raca": "Shifter",
   "classe": "Monge",
-  "subclasse": "do Caminho da Mão Aberta",
+  "subclasse": "do Caminho do Vazio",
   "nivel": 9,
   "xp": {
     "atual": 0,
@@ -17,13 +17,13 @@ window.PERSONAGEM = {
     "max": 90,
     "nota": "Por nível: 1d8 + MOD Con"
   },
-  "mensagemResistir": "Eu te falei, você é a uma força sobrenatural! Malahin te deu uma segunda chance, você sobreviverá! - Behmot",
+  "mensagemResistir": "Eu te falei, você é a uma força sobrenatural! Malahim te deu uma segunda chance, você sobreviverá! - Behmot",
   "antecedente": {
-    "nome": "A Nomade",
+    "nome": "A Nômade",
     "texto": "Uma Viajante Distante,  também chamada de Filha de Zeyon, um lugar que a maioria das pessoas da região sequer sabe que existe, tendo no máximo ouvido histórias absurdas. Criada e treinada pelo próprio Behmot para se tornar uma força sobrenatural.",
     "atributos": "+2 Des · +1 Con"
   },
-  "idiomas": "Você pode falar, ler e escrever: Comum • ÉLfico • Orc • Druídico • Dracônico",
+  "idiomas": "Você pode falar, ler e escrever: Comum • Élfico • Orc • Druídico • Dracônico",
    "tracosRaciais": [
     [
       "Visão no escuro",
@@ -44,14 +44,14 @@ window.PERSONAGEM = {
   ],
   "historiaTitulo": "A Filha de Zeyon",
   "historia": [
-    "Origem e o Fio Partido: Nascida em Zeyon e criada sob os cuidados de Behmot, Sarai cresceu vendo os pais lutarem contra horrores no mundo dos mortais — um sacrifício que a manteve viva, mas cobrou o preço mais alto. Ao lado de uma antiga amiga, também treinada por Behmot, recebeu o aviso claro sobre o mundo dos mortas e o destino de uma alma que facilmente se corrompe.",
+    "Origem e o Fio Partido: Nascida em Zeyon e criada sob os cuidados de Behmot, Sarai cresceu vendo os pais lutarem contra horrores no mundo dos mortais — um sacrifício que a manteve viva, mas cobrou o preço mais alto. Ao lado de uma antiga amiga, também treinada por Behmot, recebeu o aviso claro sobre o mundo dos mortais e o destino de uma alma que facilmente se corrompe.",
     "A Ruptura e o Colapso: Enquanto Sarai se moldou como instrumento de Malahim, a amiga abraçou a corrupção e o poder proibido. No confronto final ao lado de Lumier e seu exército, Sarai estava pronta para matá-la sem medir esforços. O impacto das magias e o ritual fora de controle romperam os planos: a Bruxa ficou selada numa dimensão espelhada, Lumier foi transportado para outro plano, e Sarai foi lançada de volta a Zeyon.",
-    "A Cobrança e o Desvio: Em Zeyon, diante da cobrança de Behmot sobre o que realmente restou daquela batalha, Sarai assume a necessidade de retornar para dar o golpe final. Ao tentar voltar ao ponto do espelho, o desvio da ruptura a joga em Onur, meses depois do grande desastre, o conhecido Dia que a Estrela Caiu em Onur. Unindo forças com Dyll para conseguirem sobreviver, Sarai passou os meses se perguntando como isso aconteceu. Mas isso não a impedirá de achar uma maneira de retornar para o ponto que cuminou tudo isso!"
+    "A Cobrança e o Desvio: Em Zeyon, diante da cobrança de Behmot sobre o que realmente restou daquela batalha, Sarai assume a necessidade de retornar para dar o golpe final. Ao tentar voltar ao ponto do espelho, o desvio da ruptura a joga em Onur, meses depois do grande desastre, o conhecido Dia que a Estrela Caiu em Onur. Unindo forças com Dyll para conseguirem sobreviver, Sarai passou os meses se perguntando como isso aconteceu. Mas isso não a impedirá de achar uma maneira de retornar para o ponto que culminou tudo isso!"
   ],
   "personalidade": [
     [
       "Recurso: Olhos em Você",
-      "“Seu sotaque, maneirismo, modos de linguagem e talvez até sua aparência lhe marcam como estrangeiros, e enqunato isso pode ser perigoso também chama atenção de pessoas curiosas com sua história.”"
+      "“Seu sotaque, maneirismo, modos de linguagem e talvez até sua aparência lhe marcam como estrangeiros, e enquanto isso pode ser perigoso também chama atenção de pessoas curiosas com sua história.”"
     ],
     [
       "Como ela é",
@@ -67,7 +67,7 @@ window.PERSONAGEM = {
     ],
     [
       "Defeito Isso foi tudo?",
-      "“Secretamente (ou nõa) a briga já começou, ela tende a achar que aguenta qualquer pancada — como ficar parada recebendo a porrada de um troll descontrolado ou encarar o fogo de frente achando que se queimar é detalhe — o que pode levá-la a absorver dano demais antes de recuar.”"
+      "“Secretamente ou não, quando a briga já começou, ela tende a achar que aguenta qualquer pancada — como ficar parada recebendo a porrada de um troll descontrolado ou encarar o fogo de frente achando que se queimar é detalhe — o que pode levá-la a absorver dano demais antes de recuar.”"
     ],
     [
       "Lema",
@@ -258,7 +258,7 @@ window.PERSONAGEM = {
         [
          
           "Mutação",
-          "Enquanto assumir a mutação, suas mãos se transformam em <b>Garras Escuras.</b> Como uma Ação Bônus, você se transforma por 1 minuto e <b>ganha Pontos de Vida Temporários iguais ao seu nível + seu modificador de Constituição</b>. No nível 9, você ganha 9 + Constituição em PV temporários (<b>12</b>)."
+          "Enquanto assumir a mutação, suas mãos se transformam em <b>Garras Escuras.</b> Como uma Ação Bônus, você se transforma por 1 minuto e <b>ganha Pontos de Vida Temporários iguais ao seu nível + seu modificador de Constituição</b>. No nível 9, você ganha 9 + 2 em PV temporários (<b>11</b>)."
        
         ]
       ]
@@ -285,7 +285,7 @@ window.PERSONAGEM = {
         ],
         [
           "Movimento Sem Armadura",
-          "Enquanto você <b>não estiver usando armadura</b> ou <b>empunhando um Escudo</b>, sua Classe de Armadura (<b>C.A</b>) básica será igual a <b>10 + mod. Des + Mod. Sab</b> (Natural)."
+          "Sua velocidade aumenta em <b>3 metros enquanto você não estiver usando armadura</b> ou empunhando um Escudo. Este bônus aumenta quando você atinge determinados níveis de Monge, conforme mostrado na tabela Características do Monge."
         ],
         [
           "Metabolismo Estranho",
@@ -401,7 +401,7 @@ window.PERSONAGEM = {
         "circulo": 0,
         "dominio": false,
         "meta": "Preparando Ação para combate",
-        "texto": "Nos primeiros turnos, <b>ative seus bônus</b> para não perder pressão ofensiva. <br><br>Esolha uma Ação Bônus de Abertura (1 por turno):<br>• <b>Mutação:</b> Ganha <b>8 PV temporário</b> e <b>+3m de deslocamento</b>;<br>• <b>Garra Mística</b> (1/dia - 1min): Garras do Vazio com <b>alcance de 4,5m</b> e causam <b>+1d6</b> de dano Necrótico por golpe;<br>• <b>Bruxaria</b> (Ver Encantamento): Amaldiçoa o alvo para tomar <b>+1d6</b> de dano Necrótico por golpe. "
+        "texto": "Nos primeiros turnos, <b>ative seus bônus</b> para não perder pressão ofensiva. <br><br>Escolha uma Ação Bônus de Abertura (1 por turno):<br>• <b>Mutação:</b> Ganha <b>11 PV temporário</b> e <b>+3m de deslocamento</b>;<br>• <b>Garra Mística</b> (1/dia - 1min): Garras do Vazio com <b>alcance de 4,5m</b> e causam <b>+1d6</b> de dano Necrótico por golpe;<br>• <b>Bruxaria</b> (Ver Encantamento): Amaldiçoa o alvo para tomar <b>+1d6</b> de dano Necrótico por golpe. "
       },
       {
         "nome": "Custo: Zero",
@@ -415,14 +415,14 @@ window.PERSONAGEM = {
         "circulo": 1,
         "dominio": false,
         "meta": "Ação + Bruxaria + Deslocamento",
-        "texto": "'Minhas garras contra a sua lâmina, quer me ver quebrá-la como um graveto?!' ou 'É só isso? Minha vez!' Seja qual for a frase entoada, um encantamento sobre você é criado com a Força das Palavras do Vazio, como uma bruxaria, tornando-a mais forte.<br><br><b>Como Funciona:</b> Com <b>Ação Bônus</b> (alcance 27m), você amaldiçoa um alvo por até <b>1 hora</b> (Concentração). Toda vez que você acertar esse alvo com um ataque, causa <b>+1d6</b> de dano Necrótico extra. Além disso, você impõe <b>desvantagem</b> nos testes de um atributo à escolha (Destreza de preferência).<br><br> Ataque e Dano (Combo):<br> • 1 Turno - Use sua bruxaria (Ação Bônus) e faça <b>2 ataques</b> na Ação. Para ficar ainda mais forte, gaste <b>1 Ki</b> usando Portadora do Vazio. Dano total: <b>2d8</b> (2 ataque) + <b>10</b> (Mod Des + 1Tatuagem) + <b>2d6</b> (Bruxaria) + <b>1d12</b> (Portadora do Vazio).<br><br>• <b>Turno 2 em diante</b> - Faça seus 4 ataques com <b>Rajada de Golpes</b> (1 Ki) + <b>Portadora do Vazio</b> (1 ki) novamente. Dano Total: <b>4d8</b> (2 Ataques + Rajada de Golpes)  + <b>10</b> (Mod Des + 1Tatuagem) + <b>4d6</b> (Bruxaria) + <b>1d12</b> (Portadora do Vazio) em um único turno, mas <b>gastará 3 Ki</b> (1 - Rajada de Golpe | 2 - Portadora do Vazio).     <br><br>Obs: Ao derrotar um inimigo e transferir a 'marca' para outra criatura, é necessário entoar novamente para o poder funcionar, por exemplo - você olha para o oponente ao lado daquele que você acabou de matar e diz com um olhar feroz: 'É você o Próximo?!'"
+        "texto": "'Minhas garras contra a sua lâmina, quer me ver quebrá-la como um graveto?!' ou 'É só isso? Minha vez!' Seja qual for a frase entoada, um encantamento sobre você é criado com a Força das Palavras do Vazio, como uma bruxaria, tornando-a mais forte.<br><br><b>Como Funciona:</b> Com <b>Ação Bônus</b> (alcance 27m), você amaldiçoa um alvo por até <b>1 hora</b> (Concentração). Toda vez que você acertar esse alvo com um ataque, causa <b>+1d6</b> de dano Necrótico extra. Além disso, você impõe <b>desvantagem</b> nos testes de um atributo à escolha (Destreza de preferência).<br><br> Ataque e Dano (Combo):<br> • 1 Turno - Use sua bruxaria (Ação Bônus) e faça <b>2 ataques</b> na Ação. Para ficar ainda mais forte, gaste <b>1 Ki</b> usando Portadora do Vazio. Dano total: <b>2d8</b> (2 ataques) + <b>10</b> (Mod Des + 1 Tatuagem) + <b>2d6</b> (Bruxaria) + <b>1d12</b> (Portadora do Vazio).<br><br>• <b>Turno 2 em diante</b> - Faça seus 4 ataques com <b>Rajada de Golpes</b> (1 Ki) + <b>Portadora do Vazio</b> (1 ki) novamente. Dano Total: <b>4d8</b> (2 Ataques + Rajada de Golpes)  + <b>10</b> (Mod Des + 1 Tatuagem) + <b>4d6</b> (Bruxaria) + <b>1d12</b> (Portadora do Vazio) em um único turno, mas <b>gastará 3 Ki</b> (1 - Rajada de Golpes | 2 - Portadora do Vazio).     <br><br>Obs: Ao derrotar um inimigo e transferir a 'marca' para outra criatura, é necessário entoar novamente para o poder funcionar, por exemplo - você olha para o oponente ao lado daquele que você acabou de matar e diz com um olhar feroz: 'É você o Próximo?!'"
       },
       {
-        "nome": "Garras do Vazios",
+        "nome": "Garras do Vazio",
         "circulo": 2,
         "dominio": false,
         "meta": "Portadora do Vazio + Tatuagens - Garras Místicas",
-        "texto": "Após <i>Entrar em Cena</i> você passa a bater em seus inimigos com a força bruta do Vazio.<br> • <b>Requisito:</b> Precisa estar com <i>Bruxaria</i> ativado.<br> • Ataque e Dano: <b>2</b> atauqes na ação <b>+ 2</b> golpes (Rajada Mística) com <b>+9</b> para acertar (d20+9) à até <b>4,5m de distância</b>, causando <b>4d8</b> (2 Atks + Rajada de Golpes 1 ki) + <b>10</b> (Mod Des + 1 tatuagem) + <b>8d6</b> (Bruxaria + Garras Místicas) + <b>1d12</b> (Portadora do Vazio 1 Ki)"
+        "texto": "Após <i>Entrar em Cena</i> você passa a bater em seus inimigos com a força bruta do Vazio.<br> • <b>Requisito:</b> Precisa estar com <i>Bruxaria</i> ativado.<br> • Ataque e Dano: <b>2</b> ataques na ação <b>+ 2</b> golpes (Rajada Mística) com <b>+9</b> para acertar (d20+9) à até <b>4,5m de distância</b>, causando <b>4d8</b> (2 Atks + Rajada de Golpes 1 ki) + <b>10</b> (Mod Des + 1 tatuagem) + <b>8d6</b> (Bruxaria + Garras Místicas) + <b>1d12</b> (Portadora do Vazio 1 Ki)"
       },
       {
         "nome": "Matadora de Magos",
@@ -463,8 +463,8 @@ window.PERSONAGEM = {
         "nome": "Desviar Ataques",
         "circulo": 3,
         "dominio": false,
-        "meta": "1/dia por Descanso Longo",
-        "texto": "Se sofrer dano contundente, perfurante ou cortante (corpo a corpo ou à distância), use sua Reação para reduzir o dano em 1d10 + 13. Se zerar o dano, gaste 1 Foco para devolver o golpe (teste de Destreza CD 15/14 ou sofre 2d8 + 4 de dano)."
+        "meta": "Sempre que tiver Reação disponível",
+        "texto": "Se sofrer dano contundente, perfurante ou cortante (corpo a corpo ou à distância), use sua Reação para reduzir o dano em 1d10 + 13. Se zerar o dano, gaste 1 Foco para devolver o golpe (teste de Destreza CD 14 ou sofre 2d8 + 5 de dano)."
       },
       {
         "nome": "Transportar-se",
@@ -494,7 +494,7 @@ window.PERSONAGEM = {
     "espacos": [
       9
     ],
-    "regra": "Os seus Pontos de Foco é a energia latente concentrada dentro de você. Para cada habilidade que você gasta 1 Ponto ou <b>1 Ki</b> você transforma essa energia em poder bruto, causando efeitos inimaginaveis contra seus inimigos mas te trazendo mais cansaço. Quando seus pontos de Ki zeram, você não perde PV não entra em Exaustão, mas fica sem a energia de outro plano para te suprir em combate."
+    "regra": "Os seus Pontos de Foco é a energia latente concentrada dentro de você. Para cada habilidade que você gasta 1 Ponto ou <b>1 Ki</b> você transforma essa energia em poder bruto, causando efeitos inimagináveis contra seus inimigos mas te trazendo mais cansaço. Quando seus pontos de Ki zeram, você não perde PV não entra em Exaustão, mas fica sem a energia de outro plano para te suprir em combate."
   },
  "equipamentos": [
     [
@@ -510,7 +510,7 @@ window.PERSONAGEM = {
         [
           "Armas",
           [
-            "<b>Tatuagem da Garra Mística</b> <br> Descrição visual: Padrões geométricos arcanos gravados nos antebraços e nas costas das mãos da Sarai, que pulsam com energia violeta do vazio quando canalizados.<br><br> Passiva: +1 Nas jogadas de Ataque e Dano comseus ataques desarmados e garras. <br><br>Habilidade: <b>Golpe Místico</b> (1/Descanso Longo — Ação Bônus): Por 1 minuto, suas garras se estendem com energia sombria. Seus ataques corpo a corpo passam a ter alcance de 4,5 metros (15 pés) e causam +1d6 de dano de força extra em cada acerto.",
+            "<b>Tatuagem da Garra Mística</b> <br> Descrição visual: Padrões geométricos arcanos gravados nos antebraços e nas costas das mãos da Sarai, que pulsam com energia violeta do vazio quando canalizados.<br><br> Passiva: +1 Nas jogadas de Ataque e Dano com seus ataques desarmados e garras. <br><br>Habilidade: <b>Golpe Místico</b> (1/Descanso Longo — Ação Bônus): Por 1 minuto, suas garras se estendem com energia sombria. Seus ataques corpo a corpo passam a ter alcance de 4,5 metros (15 pés) e causam +1d6 de dano de força extra em cada acerto.",
           ]
         ],
         [
@@ -546,7 +546,7 @@ window.PERSONAGEM = {
     "ca": 18, 
     "prof": 4,
     "iniciativa": 4,
-    "deslocamento": "15 m",
+    "deslocamento": "13.5 m",
     "cd": 14,
     "bonusDano": 5,
     "ataques": [
@@ -557,6 +557,6 @@ window.PERSONAGEM = {
       },
       
     ],
-    "comoFunciona": "<b>C.A:</b> Mod. Des (4) + Mod. Sab (2) + Braçadeiras (2) = 18 sem armadura<br><b>Iniciativa:</b> Mod. Des (4).<br><b>Ataque:</b> Prof (4) + Mod. Des (4) + Tatuagem (1)<br>• Base de Dano: Artes Marciais (1d8) + Mod Des (4) + Tatuagem (1).<br><b>Magia:</b> Prof (4) + Mod. Sab (2).<br><b>C.D:</b> 8 + Prof (4) + Mod. Sab (2)"
+    "comoFunciona": "<b>C.A:</b> Mod. Des (4) + Mod. Sab (2) + Braçadeiras (2) = 18 sem armadura<br><b>Iniciativa:</b> Mod. Des (4).<br><b>Ataque:</b> Prof (4) + Mod. Des (4) + Tatuagem (1)<br>• Base de Dano: Artes Marciais (1d8) + Mod Des (4) + Tatuagem (1).<br><b>Magia:</b> Prof (4) + Mod. Sab (2).<br><b>C.D:</b> 8 + Prof (4) + Mod. Sab (2)<br>• Deslocamento alterado: quando estiver no estado transformada, seu deslocamento sobe para <b>16.5m</b>"
   }
 };
