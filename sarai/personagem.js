@@ -17,13 +17,13 @@ window.PERSONAGEM = {
     "max": 90,
     "nota": "Por nível: 1d8 + MOD Con"
   },
-  "mensagemResistir": "Eu te falei, você é a uma força sobrenatural! Malahim te deu uma segunda chance, você sobreviverá! - Behmot",
+  "mensagemResistir": "Eu te falei, uma alma inquebrável domina o sobrenatural! Malahin te deu uma segunda chance, você sobreviverá! - Behmot",
   "antecedente": {
     "nome": "A Nômade",
     "texto": "Uma Viajante Distante,  também chamada de Filha de Zeyon, um lugar que a maioria das pessoas da região sequer sabe que existe, tendo no máximo ouvido histórias absurdas. Criada e treinada pelo próprio Behmot para se tornar uma força sobrenatural.",
     "atributos": "+2 Des · +1 Con"
   },
-  "idiomas": "Você pode falar, ler e escrever: Comum • Élfico • Orc • Druídico • Dracônico",
+  "idiomas": "Você pode falar, ler e escrever: Comum • Élfico • Orc • Druídico • Dracônico • Anão • Abiss • Rúnico - precisa de um teste para traduzir 100%",
    "tracosRaciais": [
     [
       "Visão no escuro",
@@ -42,11 +42,15 @@ window.PERSONAGEM = {
       "Como uma ação bônus, você pode assumir uma aparência mais bestial. Essa transformação dura 1 minuto, até você morrer ou até retornar à sua aparência normal como uma ação bônus. Ao se transformar, você ganha pontos de vida temporários iguais ao seu nível + seu modificador de Constituição (mínimo de 1 ponto de vida temporário)."
     ]
   ],
-  "historiaTitulo": "A Filha de Zeyon",
+   "historiaTitulo": "A Filha de Zeyon",
   "historia": [
-    "Origem e o Fio Partido: Nascida em Zeyon e criada sob os cuidados de Behmot, Sarai cresceu vendo os pais lutarem contra horrores no mundo dos mortais — um sacrifício que a manteve viva, mas cobrou o preço mais alto. Ao lado de uma antiga amiga, também treinada por Behmot, recebeu o aviso claro sobre o mundo dos mortais e o destino de uma alma que facilmente se corrompe.",
-    "A Ruptura e o Colapso: Enquanto Sarai se moldou como instrumento de Malahim, a amiga abraçou a corrupção e o poder proibido. No confronto final ao lado de Lumier e seu exército, Sarai estava pronta para matá-la sem medir esforços. O impacto das magias e o ritual fora de controle romperam os planos: a Bruxa ficou selada numa dimensão espelhada, Lumier foi transportado para outro plano, e Sarai foi lançada de volta a Zeyon.",
-    "A Cobrança e o Desvio: Em Zeyon, diante da cobrança de Behmot sobre o que realmente restou daquela batalha, Sarai assume a necessidade de retornar para dar o golpe final. Ao tentar voltar ao ponto do espelho, o desvio da ruptura a joga em Onur, meses depois do grande desastre, o conhecido Dia que a Estrela Caiu em Onur. Unindo forças com Dyll para conseguirem sobreviver, Sarai passou os meses se perguntando como isso aconteceu. Mas isso não a impedirá de achar uma maneira de retornar para o ponto que culminou tudo isso!"
+    "Origem e o Fio Partido:",
+    "Nascida em Zeyon e criada sob os cuidados de Behmot, cresci vendo meus pais lutarem contra horrores no mundo dos mortais — um sacrifício que me manteve viva, mas cobrou o preço mais alto. Ao lado de Kayla, uma antiga amiga também treinada por Behmot, recebi o aviso claro sobre o mundo dos mortais e o destino de uma alma que facilmente se corrompe. Enquanto eu me moldei como instrumento de Malahim, Kayla abraçou a corrupção, adotando o nome de Maeve e buscando poderes proibidos além do véu.",
+    "A Emissária e o Nobre de Eldovar:",
+    "Enviada como emissária de Zeyon para impedir que a corrupção dela se espalhasse, cheguei às terras de Eldovar rastreando seus passos. Enquanto eu buscava pistas sobre o paradeiro de Kayla, um jovem nobre monarca chamado Lumier me chamou em particular, revelando que aquele nome lhe era dolorosamente familiar — e que ele próprio carregava uma dívida de honra para detê-la. Unidos pelo mesmo objetivo, investigamos juntos por meses até encurralar Maeve enquanto ela conjurava um portal sombrio. Eu estava pronta para matá-la sem medir esforços, mas o impacto das magias e o ritual fora de controle romperam os planos e o próprio fluxo do tempo: Maeve ficou selada numa dimensão espelhada, Lumier foi arrastado pela fenda, e eu fui lançada de volta a Zeyon.",
+    "A Queda na Era do Eclipse:",
+    "Em Zeyon, diante da cobrança de Behmot sobre o que realmente restou daquela batalha, assumi a necessidade de retornar para dar o golpe final. Ao tentar cruzar de volta ao ponto do espelho, o desvio da ruptura me arremessou através de eras diretamente para os arredores de Onur — não no mundo que eu conhecia, mas em uma terra devastada e mergulhada na penumbra eterna dos Ciclos do Eclipse, onde ninguém mais sabe contar as horas ou os dias. Caminhando por essas ruínas sob o céu apagado, ouvi o estrondo de uma batalha desesperada no ermo: uma mulher exótica cercada por uma aberração grotesca, lutando no limite de suas forças. Sem hesitar, saltei para salvá-la no combate — certa de que este céu sombrio não vai me impedir de reencontrar meus aliados e voltar ao ponto em que tudo começou.",
+    "Resumo da Jornada:<br>• Exilada de Zeyon treinada por Behmot.<br>• Como emissária, aliou-se ao nobre Lumier em Eldovar para caçar Kayla (a bruxa Maeve); o ritual rompeu o tempo.<br>• Caiu em Onur na Era do Eclipse e saltou para salvar uma desconhecida no ermo."
   ],
   "personalidade": [
     [
@@ -55,7 +59,7 @@ window.PERSONAGEM = {
     ],
     [
       "Como ela é",
-      "“Intensa e Caótica. Cheia de presença física, unindo a massa e a resistência teimosa do pai meio-orc com os reflexos rápidos, o olhar atento e a letalidade da mãe tabaxi sob a pele Shifter. Tem postura firme e disciplinada de monge treinada por Behmot em Zeyon, enxergando-se como instrumento de Malahim e frequentemente como a solução prática quando o plano pede alguém capaz de aguentar o tranco. Respeita hierarquia e mestres de verdade, mas não tem papas na língua nem paciência para pose vazia.”"
+      "“Intensa e Caótica. Cheia de presença física, unindo a massa e a resistência teimosa do pai meio-orc com os reflexos rápidos, o olhar atento e a letalidade da mãe tabaxi sob a pele Shifter. Tem postura firme e disciplinada de monge treinada por Behmot em Zeyon, enxergando-se como instrumento de Behmot e frequentemente como a solução prática quando o plano pede alguém capaz de aguentar o tranco. Respeita hierarquia e mestres de verdade, mas não tem papas na língua nem paciência para pose vazia.”"
     ],
     [
       "Hábito · Sempre Pronta",
