@@ -12,7 +12,7 @@ window.PERSONAGEM = {
     "atual": 0,
     "proximo": 16000
   },
-  "imagens": ["img/lumier.png"],
+  "imagens": ["img/Lumier.png", "img/lumiere.png"],
   "pv": {
     "max": 108,
     "nota": "Máximo por nível: 9 × (10 + 2 Con)"
