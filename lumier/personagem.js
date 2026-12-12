@@ -12,12 +12,12 @@ window.PERSONAGEM = {
     "atual": 0,
     "proximo": 16000
   },
-  "imagens": ["img/yumier.png"],
+  "imagens": ["img/Lumier.png"],
   "pv": {
     "max": 108,
     "nota": "Máximo por nível: 9 × (10 + 2 Con)"
   },
-  "mensagemResistir": "Os céus do Mar Astral me devolveram a este mundo por um propósito... Eu não cairei antes de impedir Maeve!",
+  "mensagemResistir": "Os céus do Mar Astral me devolveram a este mundo por um propósito... Eu não cairei antes de cumprir o que me foi incumbido!",
   "antecedente": {
     "nome": "Nobre (Jovem Monarca)",
     "texto": "Antigo regente das colônias de Eldovar, você governou com punho de ferro e justiça implacável até ser traído por Kayla — a mulher que amava e que se tornou a bruxa Maeve. Após cair no Mar Astral e selar um juramento diante dos celestiais, retornou a Onur na Era do Eclipse para deter as ameaças de outros planos.",
